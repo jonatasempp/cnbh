@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Conversor DES-BH PRO – A Solução Definitiva para NFSe de Belo Horizonte</title>
+
+<style>
+    :root {
+        --primaria: #0B1F3B;
+        --secundaria: #D4A017;
+        --texto: #333333;
+        --fundo-claro: #F5F7FB;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        color: var(--texto);
+        background: #ffffff;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    /* HERO */
+
+    .hero {
+        background: radial-gradient(circle at top left, #1E3A66 0, #0B1F3B 40%, #050811 100%);
+        color: #ffffff;
+        padding: 60px 20px 80px 20px;
+    }
+
+    .hero-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+        gap: 40px;
+        align-items: center;
+    }
+
+    .hero-titulo {
+        font-size: 38px;
+        line-height: 1.2;
+        margin-bottom: 15px;
+        font-weight: 700;
+    }
+
+    .hero-sub {
+        font-size: 18px;
+        color: #DCE5FF;
+        margin-bottom: 25px;
+    }
+
+    .hero-selos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .hero-selo {
+        border-radius: 999px;
+        border: 1px solid rgba(255,255,255,0.25);
+        padding: 6px 14px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #F9FAFF;
+    }
+
+    .btn-primario {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 14px 28px;
+        border-radius: 999px;
+        background: linear-gradient(135deg, var(--secundaria), #F4C95D);
+        color: #1A1204;
+        font-size: 16px;
+        font-weight: 600;
+        box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+        border: none;
+        cursor: pointer;
+        transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-primario:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    }
+
+    .hero-mini {
+        font-size: 13px;
+        margin-top: 10px;
+        color: #C9D4FF;
+    }
+
+    .hero-card {
+        background: rgba(6, 12, 28, 0.9);
+        border-radius: 18px;
+        padding: 22px 22px 18px 22px;
+        border: 1px solid rgba(255,255,255,0.10);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .hero-card h3 {
+        font-size: 18px;
+        margin-bottom: 10px;
+        color: #F6F7FF;
+    }
+
+    .hero-card p {
+        font-size: 13px;
+        color: #D7E0FF;
+        margin-bottom: 10px;
+    }
+
+    .hero-card-ul {
+        list-style: none;
+        font-size: 13px;
+        color: #E5ECFF;
+    }
+
+    .hero-card-ul li {
+        margin-bottom: 6px;
+        display: flex;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .hero-card-ul li span {
+        color: #44E4C4;
+        font-size: 14px;
+        margin-top: 1px;
+    }
+
+    /* SEÇÕES GERAIS */
+
+    .sec {
+        padding: 60px 20px;
+    }
+
+    .sec-alt {
+        background: var(--fundo-claro);
+    }
+
+    .sec-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+    }
+
+    .sec-titulo {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--primaria);
+        margin-bottom: 10px;
+    }
+
+    .sec-sub {
+        font-size: 15px;
+        color: #666;
+        margin-bottom: 28px;
+        max-width: 680px;
+    }
+
+    /* GRID DE DOR / BENEFÍCIOS */
+
+    .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0,1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #ffffff;
+        border-radius: 14px;
+        border: 1px solid #E1E6F0;
+        padding: 20px;
+        box-shadow: 0 10px 25px rgba(15,23,42,0.06);
+    }
+
+    .card h3 {
+        font-size: 17px;
+        margin-bottom: 8px;
+        color: var(--primaria);
+    }
+
+    .card p {
+        font-size: 14px;
+        color: #555;
+    }
+
+    .chip {
+        display: inline-block;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        background: #F1F3FA;
+        color: #666;
+        border-radius: 999px;
+        padding: 4px 10px;
+        margin-bottom: 10px;
+    }
+
+    /* COMO FUNCIONA */
+
+    .steps {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0,1fr));
+        gap: 18px;
+    }
+
+    .step {
+        background: #ffffff;
+        border-radius: 14px;
+        border: 1px solid #E5E9F3;
+        padding: 18px;
+        box-shadow: 0 8px 22px rgba(15,23,42,0.05);
+    }
+
+    .step-num {
+        width: 32px;
+        height: 32px;
+        border-radius: 999px;
+        background: var(--primaria);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .step h3 {
+        font-size: 15px;
+        margin-bottom: 6px;
+        color: var(--primaria);
+    }
+
+    .step p {
+        font-size: 13px;
+        color: #555;
+    }
+
+    /* PLANOS */
+
+    .planos-wrap {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0,1fr));
+        gap: 18px;
+    }
+
+    .plano {
+        background: #ffffff;
+        border-radius: 16px;
+        border: 1px solid #E0E4F0;
+        padding: 20px;
+        position: relative;
+        box-shadow: 0 10px 24px rgba(15,23,42,0.04);
+    }
+
+    .plano-destaque {
+        border: 1px solid var(--secundaria);
+        box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+    }
+
+    .plano-label {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        background: var(--secundaria);
+        color: #1A1302;
+        padding: 3px 9px;
+        border-radius: 999px;
+        font-weight: 600;
+    }
+
+    .plano h3 {
+        font-size: 18px;
+        margin-bottom: 4px;
+        color: var(--primaria);
+    }
+
+    .plano-cnpj {
+        font-size: 12px;
+        color: #777;
+        margin-bottom: 12px;
+    }
+
+    .plano-preco {
+        font-size: 26px;
+        font-weight: 700;
+        color: var(--primaria);
+        margin-bottom: 4px;
+    }
+
+    .plano-preco small {
+        font-size: 12px;
+        font-weight: 400;
+        color: #666;
+    }
+
+    .plano-detalhe {
+        font-size: 11px;
+        color: #777;
+        margin-bottom: 10px;
+    }
+
+    .plano-ul {
+        list-style: none;
+        margin: 10px 0 16px 0;
+        padding: 0;
+        font-size: 12px;
+        color: #444;
+    }
+
+    .plano-ul li {
+        margin-bottom: 4px;
+        display: flex;
+        gap: 6px;
+        align-items: flex-start;
+    }
+
+    .plano-ul li span {
+        color: #22A06B;
+        margin-top: 1px;
+    }
+
+    .btn-plano {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 9px 0;
+        border-radius: 999px;
+        background: var(--primaria);
+        color: #fff;
+        font-size: 13px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-plano:hover {
+        background: #102A52;
+        transform: translateY(-1px);
+    }
+
+    .btn-plano-sec {
+        background: #ffffff;
+        color: var(--primaria);
+        border: 1px solid #D0D5E5;
+        margin-top: 6px;
+    }
+
+    .btn-plano-sec:hover {
+        background: #F4F6FD;
+    }
+
+    /* FAQ */
+
+    .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0,1fr));
+        gap: 18px;
+    }
+
+    .faq-item {
+        background: #ffffff;
+        border-radius: 12px;
+        border: 1px solid #E1E5F0;
+        padding: 16px;
+        box-shadow: 0 8px 18px rgba(15,23,42,0.04);
+    }
+
+    .faq-item h3 {
+        font-size: 14px;
+        margin-bottom: 6px;
+        color: var(--primaria);
+    }
+
+    .faq-item p {
+        font-size: 13px;
+        color: #555;
+    }
+
+    /* CTA FINAL */
+
+    .cta-final {
+        text-align: center;
+        padding: 55px 20px 65px 20px;
+        background: linear-gradient(135deg, #0B1F3B, #122853);
+        color: #fff;
+    }
+
+    .cta-final h2 {
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    .cta-final p {
+        font-size: 15px;
+        color: #D1D9FF;
+        margin-bottom: 22px;
+    }
+
+    footer {
+        text-align: center;
+        font-size: 11px;
+        color: #888;
+        padding: 18px 10px 26px 10px;
+        background: #050814;
+    }
+
+    /* RESPONSIVO */
+
+    @media (max-width: 960px) {
+        .hero-inner {
+            grid-template-columns: 1fr;
+        }
+        .grid-3,
+        .steps,
+        .planos-wrap,
+        .faq-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-inner">
+        <div>
+            <div class="hero-selos">
+                <div class="hero-selo">Especialista em NFSe Belo Horizonte</div>
+                <div class="hero-selo">Criado para Escritórios Contábeis</div>
+            </div>
+
+            <h1 class="hero-titulo">
+                Conversor DES-BH PRO<br>
+                <span style="color:#F4C95D;">automatize 100% a importação de NFSe para a DES-BH.</span>
+            </h1>
+
+            <p class="hero-sub">
+                Chega de TXT rejeitado, base maior que o valor bruto, ISS retido calculado errado e retrabalho em massa.
+                Seu escritório merece um sistema inteligente que <strong>entenda o XML</strong> e entregue o arquivo
+                exatamente como a PBH exige.
+            </p>
+
+            <a href="https://wa.me/5531971627985" class="btn-primario" target="_blank">
+                Falar com um especialista agora pelo WhatsApp
+                <span>📲</span>
+            </a>
+            <div class="hero-mini">
+                Atendimento personalizado para entender sua realidade e indicar o plano ideal.
+            </div>
+        </div>
+
+        <div>
+            <div class="hero-card">
+                <h3>O que o DES-BH PRO faz por você?</h3>
+                <p>Seu XML entra de um lado, o TXT perfeito para a DES-BH sai do outro. Com inteligência fiscal real.</p>
+                <ul class="hero-card-ul">
+                    <li><span>•</span> Lê o XML no layout PBH/SPED e monta a linha R completa com 45 campos.</li>
+                    <li><span>•</span> Identifica se é optante pelo Simples Nacional direto do XML (&lt;opSimpNac&gt;).</li>
+                    <li><span>•</span> Calcula corretamente ISS retido ou não retido com base em &lt;tpRetISSQN&gt; e &lt;vISSQN&gt;.</li>
+                    <li><span>•</span> Garante que a base de cálculo nunca seja maior que o valor bruto (principal causa de rejeição).</li>
+                    <li><span>•</span> Detecta deduções em &lt;vCalcDR&gt; e aplica código de situação especial e base correta.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DOR DO CONTADOR -->
+<section class="sec sec-alt">
+    <div class="sec-inner">
+        <h2 class="sec-titulo">Se você trabalha com NFSe de BH, provavelmente está enfrentando isso hoje:</h2>
+        <p class="sec-sub">
+            A Prefeitura de Belo Horizonte não perdoa TXT mal montado. E o tempo do seu time fiscal não pode ser desperdiçado
+            consertando erro de layout, base, dedução e retenção.
+        </p>
+
+        <div class="grid-3">
+            <div class="card">
+                <span class="chip">Problema 1</span>
+                <h3>Arquivos rejeitados pela DES-BH</h3>
+                <p>Erro em base de cálculo, código de retenção, tomador/prestador invertido ou campos fora do padrão PBH
+                   geram retrabalho, atrasos e desgaste com o cliente.</p>
+            </div>
+            <div class="card">
+                <span class="chip">Problema 2</span>
+                <h3>Planilhas manuais e digitação</h3>
+                <p>Em vez de atuar de forma estratégica, sua equipe fiscal fica presa em copiar/colar informações,
+                   somar valores e montar arquivos TXT na “unha”.</p>
+            </div>
+            <div class="card">
+                <span class="chip">Problema 3</span>
+                <h3>Insegurança na apuração do ISS</h3>
+                <p>Simples, não simples, retido, não retido, dedução, base líquida… um detalhe fora do lugar e a guia
+                   sai errada, gerando risco real para o cliente.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="sec">
+    <div class="sec-inner">
+        <h2 class="sec-titulo">O que muda no seu escritório com o DES-BH PRO?</h2>
+        <p class="sec-sub">
+            Você continua recebendo os mesmos XMLs de sempre. A diferença é que agora existe um sistema especialista
+            que traduz isso em um arquivo pronto para a DES-BH, com validações e inteligência fiscal embutida.
+        </p>
+
+        <div class="grid-3">
+            <div class="card">
+                <h3>Precisão fiscal</h3>
+                <p>Regras aplicadas direto do XML: Simples Nacional, retenção, dedução, base, valor bruto, tudo alinhado com a regra de Belo Horizonte.</p>
+            </div>
+            <div class="card">
+                <h3>Economia de horas por mês</h3>
+                <p>Reduza drasticamente o tempo gasto montando arquivos e revisando linha por linha. O sistema faz o trabalho pesado.</p>
+            </div>
+            <div class="card">
+                <h3>Menos risco, mais tranquilidade</h3>
+                <p>Diminuir rejeições e erros fiscais significa menos estresse, menos correção e muito mais confiança na entrega.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="sec sec-alt">
+    <div class="sec-inner">
+        <h2 class="sec-titulo">Como o DES-BH PRO funciona na sua rotina</h2>
+        <p class="sec-sub">Ele foi pensado para encaixar na rotina real de um escritório contábil. Em 3 passos:</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <h3>Cadastre o cliente</h3>
+                <p>Informe CNPJ, razão social, inscrição municipal e demais dados. O plano limita quantos CNPJs você pode cadastrar, não o número de notas.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <h3>Selecione os XMLs</h3>
+                <p>O sistema lê o layout PBH/SPED, identifica os campos corretos, coleta valores de vServ, vBC, vCalcDR, vISSQN, opSimpNac, tpRetISSQN etc.</p>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <h3>Gere o TXT para DES-BH</h3>
+                <p>Com um clique, o Conversor DES-BH PRO gera o arquivo R pronto para importação na prefeitura. Sem gambiarras, sem ajustes manuais.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PLANOS -->
+<section class="sec">
+    <div class="sec-inner">
+        <h2 class="sec-titulo">Planos pensados para o tamanho do seu escritório</h2>
+        <p class="sec-sub">
+            Você paga pelo número de CNPJs ativos no sistema, mas pode importar quantas notas precisar para cada empresa.
+            Todos os planos incluem atualizações fiscais e melhoria contínua do sistema.
+        </p>
+
+        <div class="planos-wrap">
+
+            <!-- BASIC -->
+            <div class="plano">
+                <h3>Basic</h3>
+                <div class="plano-cnpj">Até 5 CNPJs ativos</div>
+                <div class="plano-preco">R$ 147<span>/mês</span></div>
+                <div class="plano-detalhe">Ideal para escritórios pequenos ou início de operação em BH.</div>
+                <ul class="plano-ul">
+                    <li><span>✔</span> Conversão XML → TXT no layout oficial DES-BH.</li>
+                    <li><span>✔</span> Tratamento básico de valor bruto e base de cálculo.</li>
+                    <li><span>✔</span> Validação para evitar base maior que valor bruto.</li>
+                    <li><span>✔</span> Atualizações essenciais incluídas.</li>
+                </ul>
+                <a href="https://wa.me/5531971627985?text=Tenho%20interesse%20no%20plano%20Basic%20do%20Conversor%20DES-BH%20PRO" target="_blank">
+                    <button class="btn-plano">Quero o plano Basic</button>
+                </a>
+                <a href="https://wa.me/5531971627985?text=Quero%20saber%20sobre%20plano%20trimestral%20ou%20anual%20Basic" target="_blank">
+                    <button class="btn-plano btn-plano-sec">Ver opção trimestral/anual</button>
+                </a>
+            </div>
+
+            <!-- START -->
+            <div class="plano plano-destaque">
+                <div class="plano-label">Mais vendido</div>
+                <h3>Start</h3>
+                <div class="plano-cnpj">Até 20 CNPJs ativos</div>
+                <div class="plano-preco">R$ 247<span>/mês</span></div>
+                <div class="plano-detalhe">Perfeito para escritórios em crescimento com carteira relevante em BH.</div>
+                <ul class="plano-ul">
+                    <li><span>✔</span> Tudo do plano Basic.</li>
+                    <li><span>✔</span> Leitura de &lt;opSimpNac&gt; para Simples Nacional.</li>
+                    <li><span>✔</span> Cálculo de ISS retido x não retido (tpRetISSQN + vISSQN).</li>
+                    <li><span>✔</span> Detecção de dedução via &lt;vCalcDR&gt; com situação especial correta.</li>
+                    <li><span>✔</span> Histórico essencial de conversões.</li>
+                </ul>
+                <a href="https://wa.me/5531971627985?text=Tenho%20interesse%20no%20plano%20Start%20do%20Conversor%20DES-BH%20PRO" target="_blank">
+                    <button class="btn-plano">Quero o plano Start</button>
+                </a>
+                <a href="https://wa.me/5531971627985?text=Quero%20saber%20sobre%20plano%20trimestral%20ou%20anual%20Start" target="_blank">
+                    <button class="btn-plano btn-plano-sec">Ver opção trimestral/anual</button>
+                </a>
+            </div>
+
+            <!-- PLUS -->
+            <div class="plano">
+                <h3>Plus</h3>
+                <div class="plano-cnpj">Até 50 CNPJs ativos</div>
+                <div class="plano-preco">R$ 347<span>/mês</span></div>
+                <div class="plano-detalhe">Para escritórios estruturados com grande volume mensal de NFSe.</div>
+                <ul class="plano-ul">
+                    <li><span>✔</span> Tudo do plano Start.</li>
+                    <li><span>✔</span> Diagnóstico avançado comparando XML × linha R.</li>
+                    <li><span>✔</span> Auditoria detalhada de valores, bases e regimes.</li>
+                    <li><span>✔</span> Relatórios completos por cliente/período.</li>
+                </ul>
+                <a href="https://wa.me/5531971627985?text=Tenho%20interesse%20no%20plano%20Plus%20do%20Conversor%20DES-BH%20PRO" target="_blank">
+                    <button class="btn-plano">Quero o plano Plus</button>
+                </a>
+                <a href="https://wa.me/5531971627985?text=Quero%20saber%20sobre%20plano%20trimestral%20ou%20anual%20Plus" target="_blank">
+                    <button class="btn-plano btn-plano-sec">Ver opção trimestral/anual</button>
+                </a>
+            </div>
+
+            <!-- PREMIUM -->
+            <div class="plano">
+                <h3>Premium</h3>
+                <div class="plano-cnpj">CNPJs ilimitados</div>
+                <div class="plano-preco">R$ 497<span>/mês</span></div>
+                <div class="plano-detalhe">Para BPO fiscal, grandes escritórios e operações de alto volume.</div>
+                <ul class="plano-ul">
+                    <li><span>✔</span> Tudo do plano Plus.</li>
+                    <li><span>✔</span> CNPJs ilimitados cadastrados no sistema.</li>
+                    <li><span>✔</span> Suporte prioritário.</li>
+                    <li><span>✔</span> Acesso imediato a novas funcionalidades e melhorias futuras.</li>
+                </ul>
+                <a href="https://wa.me/5531971627985?text=Tenho%20interesse%20no%20plano%20Premium%20do%20Conversor%20DES-BH%20PRO" target="_blank">
+                    <button class="btn-plano">Quero o plano Premium</button>
+                </a>
+                <a href="https://wa.me/5531971627985?text=Quero%20saber%20sobre%20plano%20trimestral%20ou%20anual%20Premium" target="_blank">
+                    <button class="btn-plano btn-plano-sec">Ver opção trimestral/anual</button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-alt">
+    <div class="sec-inner">
+        <h2 class="sec-titulo">Perguntas frequentes</h2>
+        <p class="sec-sub">Algumas dúvidas que costumam surgir antes da contratação:</p>
+
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>O sistema limita o número de notas que posso importar?</h3>
+                <p>Não. O limite é por CNPJ cadastrado no sistema. Cada CNPJ pode ter quantas NFSe forem necessárias dentro do período.</p>
+            </div>
+            <div class="faq-item">
+                <h3>O DES-BH PRO é atualizado quando a prefeitura muda alguma regra?</h3>
+                <p>Sim. Manter o sistema em linha com o layout e as regras da PBH é prioridade. Ajustes são liberados via atualização.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Consigo testar antes de contratar definitivamente?</h3>
+                <p>Você pode conversar pelo WhatsApp, enviar XMLs de exemplo e ver como o sistema monta as informações para a DES-BH.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Como funciona a ativação por licença?</h3>
+                <p>A ativação é feita por chave de licença vinculada ao seu CNPJ e ao plano contratado, com validade mensal, trimestral ou anual.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+    <h2>Pronto para parar de sofrer com TXT rejeitado na DES-BH?</h2>
+    <p>Receba uma demonstração, tire suas dúvidas e veja qual plano faz mais sentido para sua realidade.</p>
+    <a href="https://wa.me/5531971627985?text=Quero%20saber%20mais%20sobre%20o%20Conversor%20DES-BH%20PRO" class="btn-primario" target="_blank">
+        Falar agora pelo WhatsApp 📲
+    </a>
+</section>
+
+<footer>
+    © 2025 – Conversor DES-BH PRO. Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
